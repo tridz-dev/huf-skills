@@ -1,0 +1,36 @@
+{
+  "name": "Huf Official Skills",
+  "description": "Curated, Phase-1-compatible skills for the Huf agent platform. These skills bundle instructions and wiring for existing Huf tools — no code execution required.",
+  "source_url": "https://github.com/tridz-dev/huf-skills",
+  "ref": "main",
+  "skills_path": "skills",
+  "skills": [
+    {
+      "name": "huf-pdf-helper",
+      "title": "PDF Helper",
+      "description": "Helps agents answer questions about PDF documents and extract text using Huf's built-in OCR and file tools.",
+      "path": "skills/huf-pdf-helper",
+      "author": "Tridz",
+      "version": "1.0.0",
+      "category": "General"
+    },
+    {
+      "name": "huf-http-helper",
+      "title": "HTTP Helper",
+      "description": "Gives agents safe, SSRF-protected GET and POST capabilities for calling external APIs.",
+      "path": "skills/huf-http-helper",
+      "author": "Tridz",
+      "version": "1.0.0",
+      "category": "General"
+    },
+    {
+      "name": "huf-data-helper",
+      "title": "Data Helper",
+      "description": "Helps agents read, create, update and delete Frappe documents using Huf's CRUD tool suite.",
+      "path": "skills/huf-data-helper",
+      "author": "Tridz",
+      "version": "1.0.0",
+      "category": "General"
+    }
+  ]
+}
