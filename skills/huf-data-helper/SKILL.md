@@ -1,5 +1,6 @@
 ---
 name: huf-data-helper
+title: Data Helper
 description: Helps agents read, create, update and delete Frappe documents using Huf's CRUD tool suite.
 compatibility:
   requires: []

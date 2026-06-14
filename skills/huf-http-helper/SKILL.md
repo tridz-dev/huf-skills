@@ -1,5 +1,6 @@
 ---
 name: huf-http-helper
+title: HTTP Helper
 description: Gives agents safe, SSRF-protected GET and POST capabilities for calling external APIs.
 compatibility:
   requires: []

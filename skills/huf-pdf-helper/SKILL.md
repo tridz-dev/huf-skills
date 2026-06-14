@@ -1,5 +1,6 @@
 ---
 name: huf-pdf-helper
+title: PDF Helper
 description: Helps agents answer questions about PDF documents and extract text using Huf's built-in OCR and file tools.
 compatibility:
   requires: []
